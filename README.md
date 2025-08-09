@@ -24,7 +24,7 @@ Most scripts read from **STDIN** and write to **STDOUT**.
 Example:
 ```bash
 cat input.fasta | python3 script.py > output.txt
-
+```
 # Lab 2 – Manipulating Data Types
 
 **Deliverables:**
